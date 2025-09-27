@@ -1,0 +1,104 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    background-color: #fff8f4; /* Light background for contrast */
+    border-bottom: 2px solid #6f3939; /* Darker border for emphasis */
+}
+
+img {
+    width: 90px;
+    height: 90px;
+    margin-top: 15px;
+    margin-left: 15px;
+    user-select: none;
+}
+.header-bg a {
+  display: flex;
+  align-items: center; /* Vertically center text with image */
+  text-decoration: none;
+}
+
+.header-bg img {
+  height: 100px;
+  width: auto;
+  margin-right: 20px; /* space between image and text */
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  margin-top: 40px;
+   /* Vertically center text */
+}
+
+.logo-text h1 {
+  font-size: 3rem;
+  color: #6f3939;
+  font-family: 'Times New Roman', Times, serif;
+  margin: 0;
+  user-select: none;
+}
+
+.logo-text span {
+  font-size: 1rem;
+  color: #6f3939;
+  font-family: 'Times New Roman', Times, serif;
+  margin-top: 5px;
+  user-select: none;
+  text-align: center;
+}
+
+
+.Navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.Navbar ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.Navbar li {
+    margin: 0 15px;
+}
+
+.Navbar a {
+    position: relative; /* Required for ::after to position correctly */
+    text-decoration: none;
+    font-size: 1.1rem;
+    color: #333;
+    font-family: Arial, sans-serif;
+    transition: color 0.3s ease;
+    user-select: none;
+}
+
+.Navbar a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px; /* Space below the text */
+    width: 0;
+    height: 2px;
+    background-color: #6f3939; /* Same as your header color */
+    transition: width 0.3s ease;
+}
+
+.Navbar a:hover {
+    color: #6f3939;
+}
+
+.Navbar a:hover::after {
+    width: 100%;
+}
+
+.Navbar a.active {
+    color: #6f3939;
+}

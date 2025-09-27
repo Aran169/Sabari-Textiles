@@ -1,0 +1,110 @@
+/* ContactPage.css */
+
+.contact-page-container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contact-heading {
+  text-align: center;
+  font-size: 3rem;
+  color: #6f3939;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.contact-underline {
+  width: 80px;
+  height: 4px;
+  background-color: #6f3939;
+  margin: 10px auto 30px auto;
+  border-radius: 2px;
+}
+
+.contact-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+/* Contact Form */
+.contact-form {
+  flex: 1 1 45%;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f9f7f7;
+}
+
+.contact-form h2 {
+  margin-bottom: 20px;
+  color: #6f3939;
+  font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.contact-form button {
+  background-color: #6f3939;
+  color: white;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #8a4a4a;
+}
+
+/* Contact Details */
+.contact-details {
+  flex: 1 1 45%;
+  padding: 20px;
+  background-color: #f9f7f7;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.contact-details h2 {
+  margin-bottom: 20px;
+    text-align: center;
+  color: #6f3939;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.contact-details p {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+/* Map Section */
+.contact-map {
+  margin-top: 40px;
+}
+
+.contact-map h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #6f3939;
+    font-family: 'Times New Roman', Times, serif;
+    
+}

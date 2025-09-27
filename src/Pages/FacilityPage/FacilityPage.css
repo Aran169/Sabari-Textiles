@@ -1,0 +1,85 @@
+.facilities-container {
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 20px 30px;
+  font-family: Arial, sans-serif;
+  color: #444;
+}
+
+.facilities-heading {
+  font-size: 2.8rem;
+  color: #6f3939;
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+  margin-bottom: 10px;
+}
+
+.facilities-underline {
+  width: 60px;
+  height: 3px;
+  background-color: #6f3939;
+  margin: 0 auto 20px auto;
+  border-radius: 2px;
+}
+
+.facilities-intro {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  text-align: justify;
+  margin-bottom: 50px;
+}
+.facility-row {
+  display: flex;
+  align-items: center;
+  justify-content:space-around;
+  margin-bottom: 50px;
+  /* Remove wrapping → keep image and text in one row */
+}
+
+.facility-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.facility-image {
+  flex: 1; /* Image takes 50% space */
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.facility-image img {
+  width: 100%; /* Adjust size */
+  height: 350px; /* Add fixed height like example */
+  object-fit: cover; /* Crop the image nicely */
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.facility-text {
+  flex: 1; /* Text takes 50% space */
+  padding: 10px 20px;
+}
+
+.facility-text h2 {
+  font-size: 2rem;
+  color: #6f3939;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.facility-text p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.facility-text h2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  background-color: #6f3939;
+  margin-top: 8px;
+  border-radius: 2px;
+}
